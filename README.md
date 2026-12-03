@@ -10,7 +10,7 @@ A lightweight, inline **"read more / read less"** text component for React Nativ
 
 Written in TypeScript, works with both TypeScript and JavaScript, and runs on React Native CLI and Expo projects.
 
-<p align="center">
+<p align="left">
   <img src="https://user-images.githubusercontent.com/33664562/184545189-81c3baa3-f59d-4228-975f-23409274e2b8.gif" alt="Read more text demo" width="320" />
 </p>
 
